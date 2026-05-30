@@ -20,34 +20,27 @@ export default function WhatWeDo() {
           <div className="col-lg-6 fade-up">
             <div className="section-label">Why integration breaks</div>
             <h2 className="section-title">
-              The real problem isn't setup — <span className="grad-blue-red">it's integration</span>
+              The real problem isn't setup, <span className="grad-blue-red">it's integration</span>
             </h2>
             <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 18, fontFamily: 'Inter,sans-serif' }}>
               You purchased Zoho One because someone said, <em>"Everything talks to everything."</em> Then sales is in Zoho CRM, finance is in Zoho Books, support is in Zoho Desk, and somehow your team is still copying and pasting customer information between tabs.
             </p>
-            <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 24, fontFamily: 'Inter,sans-serif' }}>
+            <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 18, fontFamily: 'Inter,sans-serif' }}>
               It's not a Zoho issue. It's an integration problem. And it's usually fixable in <strong style={{ color: '#0b1220' }}>weeks, not quarters</strong>.
             </p>
-            <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 30, fontFamily: 'Inter,sans-serif' }}>
-              We don't sell licenses. We connect the wires — so the platform you already paid for finally earns its keep.
+            <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 18, fontFamily: 'Inter,sans-serif' }}>
+              We don't sell licenses. We connect the wires, so the platform you already paid for finally earns its keep.
             </p>
-
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 32 }}>
-              {['Zoho REST API', 'Webhooks', 'OAuth 2.0', 'Deluge', 'Two-way sync', 'Middleware'].map(t => (
-                <span key={t} style={{
-                  background: '#f6f1ea', border: '1px solid #e8e3dc', borderRadius: 50,
-                  padding: '6px 14px', fontSize: '0.82rem', fontWeight: 600,
-                  color: '#334155', fontFamily: 'Inter,sans-serif',
-                }}>{t}</span>
-              ))}
-            </div>
+            <p style={{ fontSize: '1.02rem', color: '#475569', lineHeight: 1.8, marginBottom: 30, fontFamily: 'Inter,sans-serif' }}>
+              We are a certified Zoho partner in India and can develop Zoho REST API, configure Zoho webhook, implement Zoho OAuth 2.0 authentication, write custom Deluge scripts and sync Zoho with any other application your business uses, accounting, eCommerce, ERP, or your own tools.
+            </p>
 
             <a href="#consultation" className="btn-primary-custom ahover">
               Show Me Where My Stack Is Broken <i className="bi bi-arrow-right" />
             </a>
           </div>
 
-          <div className="col-lg-6 fade-up" style={{ transitionDelay: '0.15s' }}>
+          <div className="col-lg-6 fade-up" style={{ transitionDelay: '0.25s' }}>
             {/* "Broken stack vs Connected stack" visual */}
             <div style={{ position: 'relative', padding: 28 }}>
               <div aria-hidden style={{
@@ -74,7 +67,7 @@ export default function WhatWeDo() {
                         background: '#f1f5f9', border: '1px solid #e2e8f0',
                         borderRadius: 8, padding: '10px 8px', textAlign: 'center',
                         fontSize: '0.75rem', fontWeight: 700, color: '#475569',
-                        fontFamily: 'Plus Jakarta Sans,sans-serif',
+                        fontFamily: 'Inter,sans-serif',
                       }}>{s}</div>
                     ))}
                   </div>
@@ -121,7 +114,7 @@ export default function WhatWeDo() {
                         background: `${m.c}26`, border: `1px solid ${m.c}66`,
                         borderRadius: 8, padding: '10px 8px', textAlign: 'center',
                         fontSize: '0.75rem', fontWeight: 700, color: '#fff',
-                        fontFamily: 'Plus Jakarta Sans,sans-serif',
+                        fontFamily: 'Inter,sans-serif',
                       }}>{m.s}</div>
                     ))}
                   </div>
@@ -143,7 +136,7 @@ export default function WhatWeDo() {
                 fontSize: '0.86rem', color: '#475569', fontFamily: 'Inter,sans-serif', fontStyle: 'italic',
               }}>
                 <i className="bi bi-stopwatch" style={{ color: '#2563eb', marginRight: 6 }} />
-                Most stacks rewired in <strong style={{ color: '#0b1220' }}>2–4 weeks</strong>, not quarters.
+                Most stacks rewired in <strong style={{ color: '#0b1220' }}>2 to 4 weeks</strong>, not quarters.
               </div>
             </div>
           </div>

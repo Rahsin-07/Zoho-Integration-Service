@@ -4,13 +4,13 @@ import { useEffect, useRef } from 'react'
 const options = [
   { icon: 'bi-calendar-event',    color: '#f59e0b', title: 'Book a free strategy call',   sub: '30 mins · Zoho Bookings',                href: 'https://arul-zoflowx.zohobookings.in/#/Zoho_Consultation' },
   { icon: 'bi-file-earmark-text', color: '#2563eb', title: 'Send me an integration audit', sub: 'See exactly what you\'ll get',           href: 'mailto:info@zoflowx.com?subject=Send%20me%20an%20integration%20audit' },
-  { icon: 'bi-telephone',         color: '#dc2626', title: 'Talk to an integrator now',    sub: 'Mon–Fri, 10am–7pm IST',                  href: 'tel:+918190009222' },
+  { icon: 'bi-telephone',         color: '#dc2626', title: 'Talk to an integrator now',    sub: 'Mon to Fri, 10am to 7pm IST',                  href: 'tel:+918190009222' },
 ]
 
 const pillars = [
   { icon: 'bi-clipboard2-check', title: 'Free integration audit', desc: 'We find the gaps before we touch a single setting.' },
-  { icon: 'bi-shield-lock',      title: 'No copy-paste fixes',    desc: 'Clean APIs, OAuth 2.0, and real two-way sync — built to last.' },
-  { icon: 'bi-stopwatch',        title: 'Live in 2–4 weeks',      desc: 'Scoped honestly. Delivered on time. Supported after.' },
+  { icon: 'bi-shield-lock',      title: 'No copy-paste fixes',    desc: 'Clean APIs, OAuth 2.0, and real two-way sync, built to last.' },
+  { icon: 'bi-stopwatch',        title: 'Live in 2 to 4 weeks',      desc: 'Scoped honestly. Delivered on time. Supported after.' },
 ]
 
 export default function Consultation() {
@@ -49,7 +49,7 @@ export default function Consultation() {
               Zoho Integration Services
             </span>
             <h2 style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif',
+              fontFamily: 'Inter,sans-serif',
               fontSize: 'clamp(2rem, 4.2vw, 3.1rem)', fontWeight: 800,
               color: '#fff', marginBottom: 20, letterSpacing: '-0.022em', lineHeight: 1.1,
             }}>
@@ -63,7 +63,7 @@ export default function Consultation() {
               marginBottom: 34, lineHeight: 1.75, maxWidth: 520,
               fontFamily: 'Inter,sans-serif',
             }}>
-              Tell us what's not talking to what. A Zoho integration specialist from ZoFlowX will map your data flow, pinpoint exactly where the wires are crossed, and hand you a clear fix — <strong style={{ color: '#fff' }}>in 30 minutes, not 30 days</strong>.
+              Tell us what's not talking to what. A Zoho integration specialist from ZoFlowX will map your data flow, pinpoint exactly where the wires are crossed, and hand you a clear fix, <strong style={{ color: '#fff' }}>in 30 minutes, not 30 days</strong>.
             </p>
 
             {/* Three pillars */}
@@ -86,10 +86,10 @@ export default function Consultation() {
                     <i className={`bi ${p.icon}`} />
                   </div>
                   <div>
-                    <div style={{
-                      fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                    <h4 style={{
+                      fontFamily: 'Inter,sans-serif', fontWeight: 800,
                       color: '#fff', fontSize: '0.94rem', marginBottom: 2,
-                    }}>{p.title}</div>
+                    }}>{p.title}</h4>
                     <div style={{
                       fontSize: '0.82rem', color: 'rgba(255,255,255,0.65)',
                       fontFamily: 'Inter,sans-serif', lineHeight: 1.5,
@@ -99,39 +99,10 @@ export default function Consultation() {
               ))}
             </div>
 
-            {/* Founder card */}
-            <div style={{
-              display: 'flex', alignItems: 'center', gap: 16,
-              padding: '18px 22px', background: 'rgba(255,255,255,0.05)',
-              border: '1px solid rgba(255,255,255,0.1)', borderRadius: 14,
-              backdropFilter: 'blur(8px)',
-            }}>
-              <div style={{
-                width: 56, height: 56, borderRadius: '50%',
-                background: 'var(--grad-tri)',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
-                color: '#fff', fontSize: '1.05rem', flexShrink: 0,
-                boxShadow: '0 8px 26px rgba(220,38,38,0.4)',
-              }}>AR</div>
-              <div>
-                <div style={{
-                  fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
-                  color: '#fff', fontSize: '0.95rem',
-                }}>Arul Raj</div>
-                <div style={{
-                  fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)',
-                  marginTop: 2, fontFamily: 'Inter,sans-serif',
-                }}>Founder · 13+ years on Zoho · Ex-Oracle, Ex-Infosys</div>
-                <div style={{
-                  fontSize: '0.82rem', color: 'rgba(255,255,255,0.7)',
-                  marginTop: 6, fontStyle: 'italic', fontFamily: 'Inter,sans-serif',
-                }}>"I personally audit every stack before we quote a single line."</div>
-              </div>
-            </div>
+           
           </div>
 
-          {/* Right panel — pick a way to start */}
+          {/* Right panel: pick a way to start */}
           <div className="col-lg-6 fade-up" style={{ transitionDelay: '0.15s' }}>
             <div style={{
               background: '#f6f1ea', borderRadius: 26, padding: '40px 36px',
@@ -157,7 +128,7 @@ export default function Consultation() {
 
               <div style={{ position: 'relative' }}>
                 <h3 style={{
-                  fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  fontFamily: 'Inter,sans-serif',
                   fontSize: '1.55rem', fontWeight: 800, color: '#0b1220',
                   marginBottom: 6, letterSpacing: '-0.015em',
                 }}>Pick a way to start</h3>
@@ -209,7 +180,7 @@ export default function Consultation() {
                       </div>
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <div style={{
-                          fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 800,
+                          fontFamily: 'Inter,sans-serif', fontWeight: 800,
                           fontSize: '0.94rem', color: '#0b1220', marginBottom: 3,
                         }}>{opt.title}</div>
                         <div style={{

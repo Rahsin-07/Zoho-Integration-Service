@@ -24,7 +24,7 @@ export default function Footer() {
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <LogoMark size={36} />
               <div style={{
-                fontFamily: 'Plus Jakarta Sans,sans-serif',
+                fontFamily: 'Inter,sans-serif',
                 fontSize: '1.6rem', fontWeight: 800, color: '#fff',
                 letterSpacing: '-0.02em',
               }}>
@@ -52,7 +52,7 @@ export default function Footer() {
               fontSize: '0.9rem', maxWidth: 340, lineHeight: 1.7,
               color: 'rgba(255,255,255,0.55)', fontFamily: 'Inter,sans-serif',
             }}>
-              India's trusted Zoho integration partner. We design and build clean, two-way Zoho integrations — from CRM and Books to ERPs, eCommerce, and your own internal tools. Serving clients across India, USA, UK, UAE, Singapore and Australia.
+              India's trusted Zoho integration partner. We design and build clean, two-way Zoho integrations, from CRM and Books to ERPs, eCommerce, and your own internal tools. Serving clients across India, USA, UK, UAE, Singapore and Australia.
             </p>
 
             <div style={{ marginTop: 22, display: 'flex', gap: 10 }}>
@@ -80,7 +80,7 @@ export default function Footer() {
 
           <div className="col-6 col-lg-2">
             <div style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.78rem',
+              fontFamily: 'Inter,sans-serif', fontSize: '0.78rem',
               fontWeight: 800, letterSpacing: '1.8px', textTransform: 'uppercase',
               color: 'rgba(255,255,255,0.45)', marginBottom: 18,
             }}>Company</div>
@@ -103,7 +103,7 @@ export default function Footer() {
 
           <div className="col-6 col-lg-3">
             <div style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.78rem',
+              fontFamily: 'Inter,sans-serif', fontSize: '0.78rem',
               fontWeight: 800, letterSpacing: '1.8px', textTransform: 'uppercase',
               color: 'rgba(255,255,255,0.45)', marginBottom: 18,
             }}>Services</div>
@@ -133,7 +133,7 @@ export default function Footer() {
 
           <div className="col-lg-3">
             <div style={{
-              fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.78rem',
+              fontFamily: 'Inter,sans-serif', fontSize: '0.78rem',
               fontWeight: 800, letterSpacing: '1.8px', textTransform: 'uppercase',
               color: 'rgba(255,255,255,0.45)', marginBottom: 18,
             }}>Contact</div>

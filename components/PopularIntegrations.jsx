@@ -8,7 +8,7 @@ const integrations = [
     to: 'QuickBooks',
     fromColor: '#2563eb',
     toColor: '#16a34a',
-    title: 'Zoho CRM ↔ QuickBooks',
+    title: 'Zoho CRM and QuickBooks integration',
     desc: 'Invoices, payments, and contact sync without duplicates. Ideal for service businesses billing recurring clients.',
   },
   {
@@ -17,7 +17,7 @@ const integrations = [
     to: 'Shopify',
     fromColor: '#dc2626',
     toColor: '#84cc16',
-    title: 'Zoho ↔ Shopify',
+    title: 'Zoho and Shopify Integration',
     desc: 'Order, customer, and inventory sync in real time, with abandoned-cart triggers connected to CRM workflows.',
   },
   {
@@ -26,7 +26,7 @@ const integrations = [
     to: 'Zoho CRM',
     fromColor: '#0ea5e9',
     toColor: '#2563eb',
-    title: 'Salesforce ↔ Zoho CRM',
+    title: 'Salesforce + Zoho CRM Integration',
     desc: 'Sync leads, contacts, and deals between Salesforce and Zoho CRM in real time, with proper field mapping, workflow alignment, and no duplicate records.',
   },
   {
@@ -35,7 +35,7 @@ const integrations = [
     to: 'Zoho',
     fromColor: '#f59e0b',
     toColor: '#2563eb',
-    title: 'Google Workspace ↔ Zoho',
+    title: 'Connect Google Workspace with Zoho',
     desc: 'Gmail, Calendar, Drive, and Meet connected with CRM, Books, and Desk. Includes single sign-on.',
   },
   {
@@ -44,7 +44,7 @@ const integrations = [
     to: 'Zoho CRM',
     fromColor: '#25d366',
     toColor: '#2563eb',
-    title: 'WhatsApp Business ↔ Zoho CRM',
+    title: 'Connect WhatsApp Business with Zoho CRM',
     desc: 'Official Cloud API setup, two-way conversations, template approvals, and full message history inside CRM.',
   },
   {
@@ -53,7 +53,7 @@ const integrations = [
     to: 'Zoho',
     fromColor: '#dc2626',
     toColor: '#f59e0b',
-    title: 'ERP ↔ Zoho Books & Inventory',
+    title: 'Zoho ERP integration services',
     desc: 'Connect Tally, SAP, NetSuite, or Microsoft Dynamics with Zoho Books and Inventory. Custom middleware where needed.',
   },
 ]
@@ -80,14 +80,14 @@ export default function PopularIntegrations() {
               The integrations clients <span className="grad-blue-red">ask for most</span>
             </h2>
             <p className="section-sub">
-              These are found in about <strong style={{ color: '#0b1220' }}>70% of the projects we scope</strong>. We've shipped each of them dozens of times — which means we already know the field-mapping headaches, the OAuth quirks, and the "why is this duplicating?" gotchas before they happen.
+              These are found in about <strong style={{ color: '#0b1220' }}>70% of the projects we scope</strong>. We've shipped each of them dozens of times, which means we already know the field-mapping headaches, the OAuth quirks, and the "why is this duplicating?" gotchas before they happen.
             </p>
           </div>
         </div>
 
         <div className="row g-4">
           {integrations.map((it, i) => (
-            <div className="col-md-6 col-lg-4 fade-up" key={it.title} style={{ transitionDelay: `${i * 0.06}s` }}>
+            <div className="col-md-6 col-lg-4 fade-up" key={it.title} style={{ transitionDelay: `${i * 0.12}s` }}>
               <div style={{
                 background: '#fff', border: '1px solid #e8e3dc',
                 borderRadius: 20, padding: '30px 28px', height: '100%',
@@ -109,7 +109,7 @@ export default function PopularIntegrations() {
                   e.currentTarget.querySelector('.int-arrow').style.transform = ''
                 }}
               >
-                {/* From → To visual bridge */}
+                {/* From / To visual bridge */}
                 <div className="int-bridge" style={{
                   display: 'flex', alignItems: 'center', gap: 12, marginBottom: 22,
                   transition: 'transform 0.35s',
@@ -142,7 +142,7 @@ export default function PopularIntegrations() {
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                     fontSize: '1.1rem', flexShrink: 0, fontWeight: 800,
                     border: `1px solid ${it.toColor}30`,
-                    fontFamily: 'Plus Jakarta Sans,sans-serif',
+                    fontFamily: 'Inter,sans-serif',
                   }}>
                     <i className="bi bi-check2" />
                   </div>
@@ -166,7 +166,7 @@ export default function PopularIntegrations() {
 
                 <h3 style={{
                   fontSize: '1.08rem', fontWeight: 800, color: '#0b1220',
-                  marginBottom: 10, fontFamily: 'Plus Jakarta Sans,sans-serif',
+                  marginBottom: 10, fontFamily: 'Inter,sans-serif',
                   lineHeight: 1.3,
                 }}>{it.title}</h3>
                 <p style={{
@@ -182,7 +182,7 @@ export default function PopularIntegrations() {
           ))}
         </div>
 
-        {/* Banner for "don't see yours" */}
+        {/* H4 + CTA */}
         <div className="fade-up" style={{
           marginTop: 44, padding: '28px 32px',
           background: '#fff', border: '1px solid #e8e3dc',
@@ -197,11 +197,8 @@ export default function PopularIntegrations() {
           <div style={{ flex: 1, minWidth: 260, paddingLeft: 8 }}>
             <h4 style={{
               fontSize: '1.1rem', fontWeight: 800, color: '#0b1220',
-              marginBottom: 6, fontFamily: 'Plus Jakarta Sans,sans-serif',
-            }}>Don't see yours? We've probably built it.</h4>
-            <p style={{ fontSize: '0.9rem', color: '#64748b', marginBottom: 0, fontFamily: 'Inter,sans-serif' }}>
-              If it has an API, we'll connect it. Tell us your stack and we'll map the route.
-            </p>
+              marginBottom: 0, fontFamily: 'Inter,sans-serif',
+            }}>Don't see yours? We've probably built it</h4>
           </div>
           <a href="#consultation" className="btn-primary-custom ahover">
             Tell Us What You Need to Connect <i className="bi bi-arrow-right" />

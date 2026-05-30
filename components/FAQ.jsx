@@ -4,43 +4,43 @@ import { useState, useEffect, useRef } from 'react'
 const faqs = [
   {
     q: 'How long does a typical Zoho integration project take?',
-    a: '2–3 weeks end-to-end for a single integration (e.g., Zoho CRM ↔ QuickBooks) — discovery, build, test, and go-live. Full Zoho One implementation with multiple integrations takes 4–8 weeks based on scope. We give you a firm timeline after the discovery call — no "it depends" for billing.',
+    a: '2 to 3 weeks end-to-end for a single integration (e.g., Zoho CRM ↔ QuickBooks), discovery, build, test, and go-live. Full Zoho One implementation with multiple integrations takes 4 to 8 weeks based on scope. We provide you with a firm timeline following the discovery call, no "it depends" for billing.',
   },
   {
     q: 'Are you a certified Zoho partner?',
-    a: 'Yes. We\'re a certified Zoho partner in India, certified across Zoho CRM, Zoho Books, Zoho Creator and Zoho Analytics. That means partner-tier support escalation, early access to feature releases, and (often) more favourable licensing terms than going direct.',
+    a: 'Yes. We are a certified Zoho partner in India and have been certified in Zoho CRM, Zoho Books, Zoho Creator and Zoho Analytics. This includes partner tier support escalation, early access to feature releases, and (often) more favorable licensing terms than going direct.',
   },
   {
     q: 'Do you handle Zoho integrations with custom in-house systems?',
-    a: 'All the time. We build secure middleware, custom Zoho REST API integrations, webhook handlers, and OAuth 2.0 flows. We can connect to any internal system with any kind of API (REST, SOAP, GraphQL) cleanly. If there\'s no API, we can find a path — database-level sync, scheduled file imports, etc.',
+    a: 'All the time. We create secure middleware, custom Zoho REST API integrations, webhook handlers, and OAuth 2.0 flows. We can connect to any internal system with any kind of API (REST, SOAP, GraphQL) cleanly. Otherwise, we can find a path (database-level sync, scheduled file imports, etc.).',
   },
   {
     q: 'What\'s the difference between Zoho Flow and a custom Zoho API integration?',
-    a: 'For simple trigger-based no-code workflows (new contact in CRM → add to Mailchimp), Zoho Flow is great. For complex business rules, high data volume, two-way sync with conflict resolution, audit logging, and anything that needs to scale reliably — you want a custom Zoho API integration. We use both, and we\'re honest about which one your use case needs.',
+    a: 'For simple, trigger-based no-code workflows (new contact in CRM → add to Mailchimp), Zoho Flow is great. For all other complex business rules, high volume data, two-way sync with conflict resolution, audit logging, and anything that requires reliability as your business grows, Custom Zoho API integration is for you. We use both, and we\'re honest about which one your use case needs.',
   },
   {
     q: 'Do you offer ongoing Zoho support after launch?',
-    a: 'Yes. Every project includes 30 days of hyper-care free. After that, most clients move to a monthly retainer (from a few hours per month) covering new feature requests, optimisations, and quick response to anything Zoho changes on their end.',
+    a: 'Yes. All projects come with 30 days of hyper-care for free. From there, most clients transition to a monthly retainer (which can range from a few hours per month) for new feature requests, optimizations, and quick response to anything Zoho changes on their end.',
   },
   {
     q: 'Can you migrate us from Salesforce, HubSpot, or another CRM to Zoho?',
-    a: 'Yes — we\'ve done it many times. Full Zoho data migration services including field mapping, history preservation, deduplication, and (when needed) a hybrid running period where both systems work in parallel for a few weeks while your team gets comfortable.',
+    a: 'Yes, we\'ve done it many times. Full Zoho data migration services including field mapping, history preservation, deduplication, and (when needed) a hybrid running period where both systems work in parallel for a few weeks while your team gets comfortable.',
   },
   {
     q: 'How do you handle data security during integration?',
-    a: 'OAuth 2.0 authentication, encrypted credential storage, role-based access control, audit logging, and sandbox testing before any production deployment. We\'re happy to sign NDAs and DPAs upfront, and we\'ll work with your compliance needs — GDPR, ISO 27001, HIPAA, whichever applies.',
+    a: 'OAuth 2.0 authentication, encrypted credential storage, role-based access control, audit logging, and sandbox testing prior to any production deployment. We are happy to sign NDAs and DPAs in advance, and we will work with your compliance needs (GDPR, ISO 27001, HIPAA, whichever applies).',
   },
   {
     q: 'Why pick ZoFlowX over a freelancer or a bigger agency?',
-    a: 'Freelancers tend to disappear when things break in production. Big agencies tend to put your project on a junior\'s plate while a senior shows up only for sales calls. We\'re sized to give you senior attention without enterprise overhead — and being a certified Zoho partner means we have direct support channels you don\'t.',
+    a: 'Freelancers tend to disappear when things break in production. Big agencies tend to put your project on a junior\'s plate while a senior shows up only for sales calls. We\'re sized to give you senior attention without enterprise overhead, and being a certified Zoho partner means we have direct support channels you don\'t.',
   },
   {
     q: 'Which Zoho apps can be integrated with third-party tools?',
-    a: 'Zoho CRM, Books, Inventory, Desk, Analytics and Projects are all integration-ready. Popular third-party integrations include Shopify, QuickBooks, Salesforce, Slack, Google Workspace, WhatsApp Business, and most payment gateways.',
+    a: 'Zoho apps like Zoho CRM, Zoho Books, Zoho Inventory, Zoho Desk, Zoho Analytics and Zoho Projects are supported for integration. Popular third-party integrations include Shopify, QuickBooks, Salesforce, Slack, Google Workspace, and payment gateways.',
   },
   {
     q: 'Do I need coding knowledge to set up Zoho integrations?',
-    a: 'Not always. Simple integrations can be configured using Zoho Flow or Zapier with no code required. But for custom or complex integrations — API-based work, two-way data sync, conflict resolution — you\'ll need a developer or a certified Zoho integration partner.',
+    a: 'Not always. Simple integrations can be configured using Zoho Flow or Zapier with no code required. But for custom or complex integrations, such as API-based integrations or two-way data sync, you will need a developer or a certified Zoho integration partner.',
   },
 ]
 
@@ -69,7 +69,7 @@ export default function FAQ() {
             The stuff people <span className="grad-blue-red">always ask</span>
           </h2>
           <p className="section-sub mx-auto">
-            If you don't see your question here, just send it to us directly. We answer within one business day — no chatbot, no form-letter responses.
+            If you don't see your question here, just send it to us directly. We answer within one business day, no chatbot, no form-letter responses.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function FAQ() {
                     <button onClick={() => setOpen(isOpen ? -1 : i)} style={{
                       width: '100%', textAlign: 'left', background: 'transparent',
                       border: 'none', padding: '22px 26px',
-                      fontFamily: 'Plus Jakarta Sans,sans-serif', fontWeight: 700,
+                      fontFamily: 'Inter,sans-serif', fontWeight: 700,
                       fontSize: '0.98rem', color: isOpen ? '#2563eb' : '#0b1220',
                       cursor: 'pointer', display: 'flex', justifyContent: 'space-between',
                       alignItems: 'center', gap: 16, transition: 'color 0.2s',
@@ -99,7 +99,7 @@ export default function FAQ() {
                     >
                       <span style={{ display: 'flex', alignItems: 'center', gap: 14, flex: 1 }}>
                         <span style={{
-                          fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.78rem',
+                          fontFamily: 'Inter,sans-serif', fontSize: '0.78rem',
                           fontWeight: 800,
                           color: isOpen ? '#2563eb' : '#94a3b8',
                           letterSpacing: 1, minWidth: 22,
@@ -151,11 +151,11 @@ export default function FAQ() {
 
             {/* Related pages */}
             <div className="fade-up" style={{ marginTop: 44 }}>
-              <h4 style={{
+              <h2 style={{
                 fontSize: '0.78rem', fontWeight: 700, color: '#64748b',
                 marginBottom: 16, fontFamily: 'Inter,sans-serif',
                 letterSpacing: 1.8, textTransform: 'uppercase',
-              }}>Related Pages</h4>
+              }}>Related Pages</h2>
               <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
                 {['Zoho CRM Data Migration', 'Zoho Customization Services', 'Zoho CRM Customization'].map((page, i) => {
                   const colors = ['#2563eb', '#dc2626', '#f59e0b']

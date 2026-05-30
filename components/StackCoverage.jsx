@@ -6,11 +6,11 @@ const PALETTE = ['#2563eb', '#dc2626', '#f59e0b']
 const apps = [
   { icon: 'bi-diagram-3',        name: 'Zoho CRM',       desc: 'Pipeline automation, lead scoring, custom modules, and deep API integration with sales tools.' },
   { icon: 'bi-journal-text',     name: 'Zoho Books',     desc: 'Two-way Zoho Books accounting integration with payment gateways, banks, and your CRM.' },
-  { icon: 'bi-headset',          name: 'Zoho Desk',      desc: 'Helpdesk wired into CRM, WhatsApp Business, and email — so support sees the full customer.' },
+  { icon: 'bi-headset',          name: 'Zoho Desk',      desc: 'Helpdesk wired into CRM, WhatsApp Business, and email, so support sees the full customer.' },
   { icon: 'bi-bar-chart-line',   name: 'Zoho Analytics', desc: 'Unified dashboards pulling from CRM, Books, Desk, and external warehouses via Zoho REST API.' },
   { icon: 'bi-app-indicator',    name: 'Zoho Creator',   desc: 'Low-code apps with Deluge logic, integrated to CRM, ERP, and any third-party API you need.' },
   { icon: 'bi-boxes',            name: 'Zoho Inventory', desc: 'Real-time stock sync with Shopify, Amazon, WooCommerce, and warehouse management systems.' },
-  { icon: 'bi-kanban',           name: 'Zoho Projects',  desc: 'Task automation tied to deal stages in CRM and revenue events in Books — one source of truth.' },
+  { icon: 'bi-kanban',           name: 'Zoho Projects',  desc: 'Task automation tied to deal stages in CRM and revenue events in Books, finally, one source of truth.' },
   { icon: 'bi-lightning-charge', name: 'Zoho Flow',      desc: 'No-code orchestration across 800+ apps, with custom Deluge nodes for the edge cases.' },
 ]
 
@@ -41,7 +41,7 @@ export default function StackCoverage() {
             <span className="section-label">Stack coverage</span>
           </div>
           <h2 className="section-title">
-            Every Zoho product. <span className="grad-red-yellow">Properly connected.</span>
+            Every Zoho product. <span className="grad-red-yellow">Properly connected</span>
           </h2>
           <p className="section-sub mx-auto">
             We work with all the Zoho One modules, and we know which ones need to communicate with which, where the pitfalls are, and how to configure them so that finance, sales, and ops aren't at war over data.
@@ -52,7 +52,7 @@ export default function StackCoverage() {
           {apps.map((app, i) => {
             const color = PALETTE[i % 3]
             return (
-              <div className="col-md-6 col-lg-3 fade-up" key={app.name} style={{ transitionDelay: `${i * 0.05}s` }}>
+              <div className="col-md-6 col-lg-3 fade-up" key={app.name} style={{ transitionDelay: `${i * 0.1}s` }}>
                 <div style={{
                   background: '#fff', border: '1px solid #e8e3dc',
                   borderRadius: 18, padding: '26px 22px', height: '100%',
@@ -93,7 +93,7 @@ export default function StackCoverage() {
                   </div>
                   <h3 style={{
                     fontSize: '1.02rem', fontWeight: 800, color: '#0b1220',
-                    marginBottom: 8, fontFamily: 'Plus Jakarta Sans,sans-serif',
+                    marginBottom: 8, fontFamily: 'Inter,sans-serif',
                   }}>{app.name}</h3>
                   <p style={{
                     fontSize: '0.86rem', color: '#64748b', lineHeight: 1.65,

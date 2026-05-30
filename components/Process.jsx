@@ -9,7 +9,7 @@ const steps = [
   { num: '05', icon: 'bi-rocket-takeoff', title: 'Go Live & Support',        desc: 'We launch in phases, monitor performance, and support your team to ensure everything runs smoothly.' },
 ]
 
-// Tri-color flow: blue (plan) → red (build) → yellow (launch)
+// Tri-color flow: blue (plan) -> red (build) -> yellow (launch)
 const STEP_COLORS = [
   { ring: '#3b82f6', node: 'linear-gradient(135deg, #2563eb, #3b82f6)' },
   { ring: '#1d4ed8', node: 'linear-gradient(135deg, #2563eb, #1d4ed8)' },
@@ -55,26 +55,26 @@ export default function Process() {
             </span>
           </div>
           <h2 style={{
-            fontFamily: 'Plus Jakarta Sans,sans-serif',
+            fontFamily: 'Inter,sans-serif',
             fontSize: 'clamp(2rem, 4.2vw, 3.1rem)', fontWeight: 800,
             color: '#fff', marginBottom: 18, letterSpacing: '-0.022em', lineHeight: 1.1,
           }}>
             Five steps. <span style={{
               background: 'linear-gradient(95deg, #93c5fd, #fca5a5, #fcd34d)',
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
-            }}>No surprises.</span>
+            }}>No surprises</span>
           </h2>
           <p style={{
             color: 'rgba(255,255,255,0.72)', fontSize: '1.04rem',
-            maxWidth: 680, margin: '0 auto',
+            maxWidth: 700, margin: '0 auto',
             fontFamily: 'Inter,sans-serif', lineHeight: 1.7,
           }}>
-            Most Zoho projects fail because of small but important details that are ignored — mismatched fields, user permissions, and data cases that are not tidied up. All of this is taken care of at the beginning. Before we build anything, you already know how your system will function.
+            Most Zoho projects fail because of small but important details that are ignored, such as mismatched fields, user permissions, and data cases that are not tidied up. All of this is taken care of at the beginning. Before you start building anything, you already know how your system will function.
           </p>
         </div>
 
         {/* Desktop horizontal timeline */}
-        <div className="d-none d-lg-block fade-up" style={{ position: 'relative', marginTop: 70 }}>
+        <div className="d-none d-lg-block" style={{ position: 'relative', marginTop: 70 }}>
           <div aria-hidden style={{
             position: 'absolute', top: 36, left: '8%', right: '8%', height: 3,
             background: 'linear-gradient(90deg, rgba(147,197,253,0.45) 0%, rgba(252,165,165,0.55) 50%, rgba(252,211,77,0.6) 100%)',
@@ -85,7 +85,7 @@ export default function Process() {
             {steps.map((s, i) => {
               const c = STEP_COLORS[i]
               return (
-                <div key={s.num} className="step-cell" style={{ textAlign: 'center', position: 'relative', cursor: 'default' }}>
+                <div key={s.num} className="step-cell fade-up" style={{ textAlign: 'center', position: 'relative', cursor: 'default', transitionDelay: `${i * 0.16}s` }}>
                   <div className="step-node" style={{
                     width: 72, height: 72, margin: '0 auto 20px',
                     borderRadius: '50%', background: c.node,
@@ -97,11 +97,11 @@ export default function Process() {
                     <i className={`bi ${s.icon}`} />
                   </div>
                   <div style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.72rem',
+                    fontFamily: 'Inter,sans-serif', fontSize: '0.72rem',
                     fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 6,
                   }}>STEP {s.num}</div>
                   <h3 style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '1.05rem',
+                    fontFamily: 'Inter,sans-serif', fontSize: '1.05rem',
                     fontWeight: 700, color: '#fff', marginBottom: 10, lineHeight: 1.3,
                   }}>{s.title}</h3>
                   <p style={{
@@ -118,11 +118,11 @@ export default function Process() {
         </div>
 
         {/* Mobile vertical timeline */}
-        <div className="d-lg-none fade-up">
+        <div className="d-lg-none">
           {steps.map((s, i) => {
             const c = STEP_COLORS[i]
             return (
-              <div key={s.num} style={{ display: 'flex', gap: 20, padding: '20px 0', position: 'relative' }}>
+              <div key={s.num} className="fade-up" style={{ display: 'flex', gap: 20, padding: '20px 0', position: 'relative', transitionDelay: `${i * 0.16}s` }}>
                 {i < steps.length - 1 && (
                   <div aria-hidden style={{
                     position: 'absolute', left: 29, top: 72,
@@ -140,11 +140,11 @@ export default function Process() {
                 </div>
                 <div style={{ paddingTop: 6 }}>
                   <div style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '0.7rem',
+                    fontFamily: 'Inter,sans-serif', fontSize: '0.7rem',
                     fontWeight: 800, color: '#f59e0b', letterSpacing: 2.2, marginBottom: 4,
                   }}>STEP {s.num}</div>
                   <h3 style={{
-                    fontFamily: 'Plus Jakarta Sans,sans-serif', fontSize: '1.05rem',
+                    fontFamily: 'Inter,sans-serif', fontSize: '1.05rem',
                     fontWeight: 700, color: '#fff', marginBottom: 6,
                   }}>{s.title}</h3>
                   <p style={{

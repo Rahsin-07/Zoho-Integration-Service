@@ -7,21 +7,21 @@ const articles = [
     tagColor: '#2563eb',
     readTime: '6 min read',
     title: 'Why your Zoho CRM keeps duplicating contacts (and how to actually fix it)',
-    desc: 'A walkthrough of the four most common dedup bugs we see in client tenants — mismatched email casing, phone format drift, webhook race conditions, and silent merge rules.',
+    desc: 'A walkthrough of the four most common dedup bugs we see in client tenants, mismatched email casing, phone format drift, webhook race conditions, and silent merge rules.',
   },
   {
     tag: 'Playbook',
     tagColor: '#dc2626',
     readTime: '8 min read',
     title: 'The 5 OAuth gotchas every Zoho integrator hits at least once',
-    desc: 'Token refresh storms, expired scopes, multi-DC redirects, partner-tier limits, and the mysterious "INVALID_OAUTHTOKEN" — what they mean and how we prevent them at scale.',
+    desc: 'Token refresh storms, expired scopes, multi-DC redirects, partner-tier limits, and the mysterious "INVALID_OAUTHTOKEN", what they mean and how we prevent them at scale.',
   },
   {
     tag: 'Tutorial',
     tagColor: '#f59e0b',
     readTime: '10 min read',
     title: 'Deluge patterns for safe two-way sync between Zoho and external APIs',
-    desc: 'The conventions we use on every ZoFlowX build — idempotency keys, source-of-truth tagging, retry envelopes, and audit trails — so your next developer can read what was written six months ago.',
+    desc: 'The conventions we use on every ZoFlowX build, idempotency keys, source-of-truth tagging, retry envelopes, and audit trails, so your next developer can read what was written six months ago.',
   },
 ]
 
@@ -43,19 +43,19 @@ export default function Resources() {
         <div className="row align-items-end mb-5 fade-up">
           <div className="col-lg-8">
             <div className="section-label">Insights & playbooks</div>
-            <h2 className="section-title">Latest <span className="grad-blue-red">insights</span></h2>
+            <h2 className="section-title">Latest <span className="grad-blue-red">Insights</span></h2>
             <p className="section-sub">
-              Field notes, integration patterns, and the occasional rant about why your CRM keeps duplicating contacts. Written by the people doing the work — not the marketing team.
+              Field notes, integration patterns, and the occasional rant about why your CRM keeps duplicating contacts. Written by the people doing the work, not the marketing team.
             </p>
           </div>
           <div className="col-lg-4 text-lg-end mt-3 mt-lg-0">
-            <a href="#" className="btn-outline-custom ahover">Read all insights <i className="bi bi-arrow-right" /></a>
+            <a href="#" className="btn-outline-custom ahover">Read All Insights <i className="bi bi-arrow-right" /></a>
           </div>
         </div>
 
         <div className="row g-4">
           {articles.map((a, i) => (
-            <div className="col-md-6 col-lg-4 fade-up" key={a.title} style={{ transitionDelay: `${i * 0.08}s` }}>
+            <div className="col-md-6 col-lg-4 fade-up" key={a.title} style={{ transitionDelay: `${i * 0.15}s` }}>
               <a href="#" style={{ textDecoration: 'none', display: 'block', height: '100%' }}>
                 <div style={{
                   background: '#fff', border: '1px solid #e8e3dc', borderRadius: 20,
@@ -111,7 +111,7 @@ export default function Resources() {
                     <h3 style={{
                       fontSize: '1.05rem', fontWeight: 800, color: '#0b1220',
                       marginBottom: 12, lineHeight: 1.4,
-                      fontFamily: 'Plus Jakarta Sans,sans-serif',
+                      fontFamily: 'Inter,sans-serif',
                     }}>{a.title}</h3>
                     <p style={{
                       fontSize: '0.88rem', color: '#64748b', lineHeight: 1.65,
@@ -120,7 +120,7 @@ export default function Resources() {
                     <div style={{
                       display: 'flex', alignItems: 'center', gap: 6,
                       fontSize: '0.85rem', fontWeight: 800, color: '#0b1220',
-                      fontFamily: 'Plus Jakarta Sans,sans-serif', marginTop: 'auto',
+                      fontFamily: 'Inter,sans-serif', marginTop: 'auto',
                     }}>
                       Read article <i className="bi bi-arrow-right art-arrow" style={{ color: '#94a3b8', transition: 'all 0.25s' }} />
                     </div>

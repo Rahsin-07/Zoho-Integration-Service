@@ -5,21 +5,21 @@ const cases = [
   {
     industry: 'Manufacturing',
     icon: 'bi-gear-wide-connected',
-    title: 'Zoho CRM ↔ Tally + QuickBooks for a Multi-Plant Exporter',
+    title: 'Zoho CRM + Tally + QuickBooks for a Multi-Plant Exporter',
     gradient: 'linear-gradient(135deg, #2563eb, #1d4ed8)',
     accent: '#2563eb',
     stack: ['Zoho CRM', 'Tally', 'QuickBooks', 'Zoho Books'],
     metrics: [{ num: '70%', label: 'Faster invoice cycle' }, { num: '0', label: 'Duplicate records' }],
-    desc: 'Replaced manual data entry between sales, finance and Tally with a real-time middleware. Quotes flow CRM → Books → Tally; payments reconcile back automatically.',
+    desc: 'Replaced manual data entry between sales, finance and Tally with a real-time middleware. Quotes flow CRM to Books to Tally; payments reconcile back automatically.',
   },
   {
     industry: 'Real Estate',
     icon: 'bi-building',
-    title: 'Salesforce → Zoho CRM Migration + WhatsApp Routing',
+    title: 'Salesforce to Zoho CRM Migration + WhatsApp Routing',
     gradient: 'linear-gradient(135deg, #dc2626, #b91c1c)',
     accent: '#dc2626',
     stack: ['Salesforce', 'Zoho CRM', 'WhatsApp API', 'Razorpay'],
-    metrics: [{ num: '2.4×', label: 'Site visits per agent' }, { num: '38%', label: 'Faster deal closure' }],
+    metrics: [{ num: '2.4x', label: 'Site visits per agent' }, { num: '38%', label: 'Faster deal closure' }],
     desc: 'Full migration from Salesforce with history preserved, then layered WhatsApp Cloud API for two-way conversations and Razorpay token integration for site-visit fees.',
   },
   {
@@ -53,20 +53,20 @@ export default function CaseStudies() {
           <div className="col-lg-8">
             <div className="section-label">Proof, not promises</div>
             <h2 className="section-title">
-              Recent <span className="grad-blue-red">work</span>
+              Recent <span className="grad-blue-red">Work</span>
             </h2>
             <p className="section-sub">
               A small slice of what we've shipped this year. Industries vary. The pattern doesn't: get the integration right, and the metrics fix themselves.
             </p>
           </div>
           <div className="col-lg-4 text-lg-end mt-3 mt-lg-0">
-            <a href="#" className="btn-outline-custom ahover">View all case studies <i className="bi bi-arrow-right" /></a>
+            <a href="#" className="btn-outline-custom ahover">View All Case Studies <i className="bi bi-arrow-right" /></a>
           </div>
         </div>
 
         <div className="row g-4">
           {cases.map((c, i) => (
-            <div className="col-md-6 col-lg-4 fade-up" key={c.title} style={{ transitionDelay: `${i * 0.08}s` }}>
+            <div className="col-md-6 col-lg-4 fade-up" key={c.title} style={{ transitionDelay: `${i * 0.15}s` }}>
               <div style={{
                 background: '#fff', border: '1px solid #e8e3dc',
                 borderRadius: 22, overflow: 'hidden',
@@ -93,7 +93,7 @@ export default function CaseStudies() {
                     </div>
                     <div style={{ fontSize: '0.72rem', fontWeight: 800, letterSpacing: '1.8px', textTransform: 'uppercase', opacity: 0.9, fontFamily: 'Inter,sans-serif' }}>{c.industry}</div>
                   </div>
-                  <h3 style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, fontFamily: 'Plus Jakarta Sans,sans-serif', lineHeight: 1.35, marginBottom: 0 }}>{c.title}</h3>
+                  <h3 style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, fontFamily: 'Inter,sans-serif', lineHeight: 1.35, marginBottom: 0 }}>{c.title}</h3>
                 </div>
 
                 <div style={{ padding: '26px 30px 28px', flex: 1, display: 'flex', flexDirection: 'column' }}>
